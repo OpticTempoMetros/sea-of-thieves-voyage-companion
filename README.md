@@ -3,6 +3,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=40&pause=700&color=D9B86C&center=true&vCenter=true&width=1100&height=120&lines=SEA+OF+THIEVES+HACK+2026;CANNON+AIMBOT+%7C+SHIP+ESP+%7C+RADAR;TREASURE+MAPS+%7C+HARPOON+AIM" alt="Sea of Thieves Hack 2026 with Cannon Aimbot, Ship ESP, radar, and Harpoon Aim" />
 
 <br/>
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f242c091-5d43-4127-8056-89adb3a0b1ed" />
 
 <img src="https://img.shields.io/badge/Updates-Release_Info-D9B86C?style=for-the-badge&labelColor=132822" alt="Updates: Release information" />
 <img src="https://img.shields.io/badge/Client-Steam-398B79?style=for-the-badge&labelColor=132822" alt="Client: Steam" />
@@ -11,9 +12,10 @@
 </div>
 
 # ⚓ Sea of Thieves Hack 2026
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/27a67d05-6043-435d-ac80-b58147ed9f4a" />
 
 **CFF for Sea of Thieves includes Cannon Aimbot, Pirate and Ship ESP, radar, and world markers for voyages and naval encounters.**
-
+![Uploading image.png…]()
 Keep ship breaches and ladders visible when checking your vessel, or switch the overlay to barrels, wreck cargo, and treasure-map X markers during a voyage. Cannon aiming and handheld weapon aiming have their own settings.
 
 ## Download
